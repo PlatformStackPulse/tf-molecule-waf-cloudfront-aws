@@ -85,7 +85,7 @@ provider "aws" {
 }
 
 module "cloudfront_waf" {
-  source = "git::https://github.com/PlatformStackPulse/tf-molecule-waf-cloudfront-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-molecule-waf-cloudfront-aws.git?ref=v1.1.0"
 
   # tf-label context
   namespace = "eg"
